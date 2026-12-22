@@ -1,6 +1,6 @@
 # CTDLGT
 
-Mã nguồn thực hành môn **Cấu trúc dữ liệu và Giải thuật** (C++ và Python).
+Mã nguồn đồ án môn **Cấu trúc dữ liệu và Giải thuật** (C++ và Python).
 
 ## Danh sách file
 
